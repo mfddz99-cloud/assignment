@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="Bakery website mockup">
+  <rect width="640" height="400" fill="#f6f2e8"/>
+  <rect x="40" y="40" width="560" height="320" rx="18" fill="#ffffff"/>
+  <rect x="80" y="90" width="220" height="220" rx="16" fill="#ea6b5f"/>
+  <rect x="340" y="95" width="220" height="24" rx="12" fill="#132238" opacity="0.22"/>
+  <rect x="340" y="135" width="180" height="20" rx="10" fill="#147d76"/>
+  <rect x="340" y="170" width="205" height="20" rx="10" fill="#132238" opacity="0.18"/>
+  <rect x="340" y="205" width="195" height="20" rx="10" fill="#132238" opacity="0.18"/>
+  <rect x="340" y="248" width="120" height="34" rx="17" fill="#147d76"/>
+</svg>

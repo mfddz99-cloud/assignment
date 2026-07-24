@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="Non-profit campaign site mockup">
+  <rect width="640" height="400" fill="#eaf8f6"/>
+  <rect x="50" y="50" width="540" height="300" rx="18" fill="#ffffff"/>
+  <rect x="80" y="90" width="480" height="140" rx="12" fill="#147d76"/>
+  <rect x="100" y="260" width="150" height="18" rx="9" fill="#132238" opacity="0.2"/>
+  <rect x="270" y="260" width="120" height="18" rx="9" fill="#132238" opacity="0.2"/>
+  <rect x="410" y="260" width="130" height="18" rx="9" fill="#132238" opacity="0.2"/>
+  <rect x="230" y="295" width="170" height="34" rx="17" fill="#ea6b5f"/>
+</svg>

@@ -1,0 +1,15 @@
+{
+  "name": "Harbor & Hearth Studio",
+  "short_name": "Harbor&Hearth",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f6f2e8",
+  "theme_color": "#147d76",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "64x64",
+      "type": "image/svg+xml"
+    }
+  ]
+}

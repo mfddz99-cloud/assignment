@@ -1,0 +1,58 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Space+Grotesk:wght@400;500;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --ink: #132238;
+    --sand: #f6f2e8;
+    --sun: #f2b64a;
+    --teal: #147d76;
+    --coral: #ea6b5f;
+  }
+
+  body {
+    font-family: 'Space Grotesk', sans-serif;
+    color: var(--ink);
+    background: radial-gradient(circle at top right, #ffeec2 0%, #f6f2e8 40%, #f4ece0 100%);
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: 'Fraunces', serif;
+  }
+}
+
+@layer components {
+  .container-wide {
+    @apply mx-auto w-full max-w-6xl px-4 md:px-6;
+  }
+
+  .card {
+    @apply rounded-2xl border border-slate-200/80 bg-white/90 p-6 shadow-sm;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center rounded-full bg-[color:var(--teal)] px-5 py-3 font-semibold text-white transition hover:scale-[1.02] hover:bg-[#0f6863] focus:outline-none focus:ring-2 focus:ring-[color:var(--teal)] focus:ring-offset-2;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center rounded-full border border-[color:var(--ink)] px-5 py-3 font-semibold text-[color:var(--ink)] transition hover:bg-[color:var(--ink)] hover:text-white;
+  }
+}
+
+@layer utilities {
+  .bg-grid {
+    background-image: linear-gradient(rgba(20, 125, 118, 0.08) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(20, 125, 118, 0.08) 1px, transparent 1px);
+    background-size: 24px 24px;
+  }
+
+  .text-balance {
+    text-wrap: balance;
+  }
+}
