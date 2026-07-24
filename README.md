@@ -60,3 +60,5 @@ All required project deliverables are inside `deliverables/`, including:
 ## Notes
 - Placeholder brand and client details are included so you can tailor to your real chosen business/non-profit.
 - Lighthouse report template is included; run final audits after deployment.
+
+# assignment
